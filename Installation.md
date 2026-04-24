@@ -12,3 +12,13 @@
    ```bash
    git clone [https://github.com/ваш_логин/personal-finance-manager.git](https://github.com/ваш_логин/personal-finance-manager.git)
    cd personal-finance-manager
+Настройка окружения:
+Создайте файл .env в корневой папке и укажите необходимые переменные (пароли к базе данных, секретные ключи для JWT-токенов).
+
+Запуск контейнеров:
+Выполните команду в терминале:
+
+Bash
+docker-compose up -d
+Доступ к приложению:
+После успешного развертывания всех сервисов (Backend, Frontend, PostgreSQL, Nginx), приложение будет доступно в браузере по адресу: http://localhost.
